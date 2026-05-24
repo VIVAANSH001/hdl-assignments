@@ -1,0 +1,12 @@
+# Simulation outputs
+*.vcd
+sim
+*.o
+*.out
+
+# Compiled binaries
+a.out
+
+# OS files
+.DS_Store
+Thumbs.db
